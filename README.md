@@ -3,6 +3,11 @@
 The skills I use with coding agents such as Claude Code and Codex. Most of them
 cover getting a pull request from finished code to merged.
 
+> [!NOTE]
+> These skills are primarily made for use in [T3 Code](https://github.com/pingdotgg/t3code).
+> `html` depends on its tools. The rest also work in other agents, but some lose
+> T3 Code features such as built-in PR watching.
+
 ## Install
 
 ```bash
